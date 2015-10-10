@@ -36,6 +36,7 @@ Obs.: Incluir o caminho/path do software git na variável de ambiente 'PATH' do 
 ## Instalar a ferramenta rebar (build and packaging tool for Erlang applications)
 
 Passo 1: Baixar o projeto rebar no git em https://github.com/basho/rebar.git
+
 Passo 2: Executar o script bootstrap.sh.
 
 Em ambiente Linux também pode ser utilizado apt-get e instalar o pacote rebar. 
@@ -51,37 +52,18 @@ Obs 2.: Incluir o caminho/path da pasta "bin" da pasta de instalação do rebar 
 ## Compilando o código fonte com rebar
 
 ```
-$ cd ppca_soa
+$ cd msbus
 $ rebar get-deps
 $ rebar compile
 ```
 
-## Executando a aplicação ppca_soa
-
-**erl**
-
-```
-$ cd ppca_soa
-$ cd ebin
-$ erl
-1> l(ppca_soa).
-2> WebServer = ppca_soa:start(2301).
-```
-
-Obs.: Usar manualmente o erl é propenso a erros pois o caminho das libs não estará configurado.
-
-**Pela linha de comando (RECOMENDADO)**
+## Executando a aplicação msbus
 
 ```
 Linux:
-$ cd ppca_soa
-$ ./start_server.sh
+$ ./start.sh
 
 Windows:
-cd ppca_soa
-start_server.bat
+start.bat
 ```
 
-## Iniciar os estudos com Erlang
-
-Uma ótima fonte de estudo é este link: https://github.com/0xAX/erlang-bookmarks/blob/master/ErlangBookmarks.md

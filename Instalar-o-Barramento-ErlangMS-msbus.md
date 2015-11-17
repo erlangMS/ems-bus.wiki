@@ -67,7 +67,32 @@ $ rebar get-deps
 $ rebar compile
 ```
 
-## Executando a aplicação msbus
+## Configurando o barramento
+
+O barramento possui um arquivo de configuração chamado msbus.conf localizado na pasta "priv/conf". Edite este arquivo com o conteúdo a seguir:
+
+{
+	"tcp_listen_address" : ["127.0.0.1"],
+	"tcp_port": 2301,
+	"tcp_keepalive": "true",
+	"tcp_nodelay": "true",
+	"tcp_max_http_worker" : 10,
+	"log_file_dest" : "logs",
+	"log_file_checkpoint" : 6000
+}
+
+Sobre os parâmetros
+
+"tcp_listen_address" - Permite definir a lista de IPs que o barramento vai utilizar.
+"tcp_listen_address" - Permite definir a porta que o barramento vai escutar as requisições.
+
+
+Outros parâmetros opcionais:
+
+"cat_host_alias" - Permite definir uma lista de hostnames onde estão localizados os servidores de aplicação onde estão publicados os serviços.
+
+
+## Executando o barramento
 
 ```
 Linux:

@@ -71,6 +71,7 @@ $ rebar compile
 
 O barramento possui um arquivo de configuração chamado msbus.conf localizado na pasta "priv/conf". Edite este arquivo com o conteúdo a seguir:
 
+```JSON
 {
 	"tcp_listen_address" : ["127.0.0.1"],
 	"tcp_port": 2301,
@@ -80,16 +81,18 @@ O barramento possui um arquivo de configuração chamado msbus.conf localizado n
 	"log_file_dest" : "logs",
 	"log_file_checkpoint" : 6000
 }
+```
 
-Sobre os parâmetros
+###Sobre os parâmetros
 
-"tcp_listen_address" - Permite definir a lista de IPs que o barramento vai utilizar.
-"tcp_listen_address" - Permite definir a porta que o barramento vai escutar as requisições.
+tcp_listen_address - Permite definir a lista de IPs que o barramento vai utilizar.
+
+tcp_listen_address - Permite definir a porta que o barramento vai escutar as requisições de serviços.
 
 
-Outros parâmetros opcionais:
+###Outros parâmetros opcionais
 
-"cat_host_alias" - Permite definir uma lista de hostnames onde estão localizados os servidores de aplicação onde estão publicados os serviços.
+cat_host_alias - Permite definir um alias para o nome dos servidores onde estão executando os servidores de aplicação que contém os serviços.
 
 
 ## Executando o barramento

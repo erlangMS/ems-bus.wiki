@@ -4,7 +4,7 @@ a) Erlang, versão OTP 18 ou superior, disponível em https://www.erlang-solutio
 
 b) Git, disponível em https://git-scm.com/downloads.
 
-Obs.: Esta fora do escopo desta wiki explicar como instalar o Erlang e o Git. Basicamente, o processo de instalação se traduz em baixar o software e executar o instalador.
+Obs.: Esta fora do escopo desta wiki explicar como instalar o Erlang ou o Git, pois basicamente, o processo de instalação se traduz em baixar o software e executar o instalador.
 
 ***
 

@@ -69,7 +69,7 @@ $ rebar compile
 
 ## Configurando o barramento
 
-O barramento possui um arquivo de configuração chamado msbus.conf localizado na pasta "priv/conf". Edite este arquivo com o conteúdo a seguir:
+O barramento possui um arquivo de configuração chamado *msbus.conf* localizado na pasta *priv/conf*. Edite este arquivo com o conteúdo a seguir:
 
 ```JSON
 {
@@ -77,7 +77,7 @@ O barramento possui um arquivo de configuração chamado msbus.conf localizado n
 	"tcp_port": 2301,
 	"tcp_keepalive": "true",
 	"tcp_nodelay": "true",
-	"tcp_max_http_worker" : 10,
+	"tcp_max_http_worker" : 12,
 	"log_file_dest" : "logs",
 	"log_file_checkpoint" : 6000
 }
@@ -85,14 +85,23 @@ O barramento possui um arquivo de configuração chamado msbus.conf localizado n
 
 ###Sobre os parâmetros
 
-tcp_listen_address - Permite definir a lista de IPs que o barramento vai utilizar.
+tcp_listen_address - Define a lista de IPs que o barramento vai utilizar. Por default localhost.
 
-tcp_listen_address - Permite definir a porta que o barramento vai escutar as requisições de serviços.
+tcp_listen_address - Define a porta que o barramento vai escutar as requisições de serviços. O default é 2301.
 
+tcp_keepalive - habilita a configuração keepalive do TCP/IP. O default é true.
+
+tcp_nodelay - habilita a configuração tcp_nodelay do TCP/IP. O default é true.
+
+tcp_max_http_worker - Define quantos processados serão instanciados para processar a fila de requisições HTTP/REST.
+
+log_file_dest - Define o caminho da pasta de logs. Por defaul é logs.
+
+log_file_checkpoint - Define quanto tempo o barramento vai armazenar em cache os logs em cache para evitar chamadas ao sistema de arquivo. O default é 6ms. 
 
 ###Outros parâmetros opcionais
 
-cat_host_alias - Permite definir um alias para o nome dos servidores onde estão executando os servidores de aplicação que contém os serviços.
+cat_host_alias - Define uma lista de aliases para os nomes de servidores onde estão executando os servidores de aplicação que contém os serviços publicados.
 
 
 ## Executando o barramento

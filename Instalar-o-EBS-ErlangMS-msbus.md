@@ -79,21 +79,21 @@ O barramento possui um arquivo de configuração chamado *msbus.conf* localizado
 
 tcp_listen_address - Define a lista de IPs que o barramento vai utilizar. Por default 127.0.0.1.
 
-tcp_listen_address - Define a porta que o barramento vai escutar as requisições de serviços. O default é 2301.
+tcp_listen_address - Define a porta que o barramento vai escutar as requisições HTTP/REST. O default é 2301.
 
 tcp_keepalive - habilita a configuração keepalive do TCP/IP. O default é true.
 
 tcp_nodelay - habilita a configuração tcp_nodelay do TCP/IP. O default é true.
 
-tcp_max_http_worker - Define quantos processados serão instanciados para processar a fila de requisições HTTP/REST.
+tcp_max_http_worker - Define quantos processos serão instanciados para processar a fila de requisições HTTP/REST.
 
-log_file_dest - Define o caminho da pasta de logs. Por defaul é logs.
+log_file_dest - Define o caminho da pasta de logs. Por default é logs.
 
-log_file_checkpoint - Define quanto tempo o barramento vai armazenar em cache os logs em cache para evitar chamadas ao sistema de arquivo. O default é 6ms. 
+log_file_checkpoint - Define quanto tempo em microsegundos o barramento vai armazenar os logs em cache para evitar chamadas ao sistema de arquivo. O default é 6ms. 
 
 ###Outros parâmetros opcionais
 
-cat_host_alias - Define uma lista de aliases para os nomes de servidores onde estão executando os servidores de aplicação que contém os serviços publicados.
+cat_host_alias - Define uma lista de aliases para os nomes ou IPs dos servidores onde estão executando os servidores de aplicação que contém os serviços ErlangMS publicados.
 
 
 ## Executando o barramento

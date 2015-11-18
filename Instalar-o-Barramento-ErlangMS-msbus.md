@@ -77,7 +77,7 @@ O barramento possui um arquivo de configuração chamado *msbus.conf* localizado
 
 ###Sobre os parâmetros
 
-tcp_listen_address - Define a lista de IPs que o barramento vai utilizar. Por default localhost.
+tcp_listen_address - Define a lista de IPs que o barramento vai utilizar. Por default 127.0.0.1.
 
 tcp_listen_address - Define a porta que o barramento vai escutar as requisições de serviços. O default é 2301.
 

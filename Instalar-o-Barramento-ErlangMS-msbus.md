@@ -2,17 +2,9 @@ Antes de seguir as instruções deste tutorial, é necessário instalar os segui
 
 a) Erlang, versão OTP 18 ou superior, disponível em https://www.erlang-solutions.com.
 
-Passo 1: Baixar o pacote do software Erlang
-
-Passo 2: Instalar o pacote com dpkg
-
-<b>Exemplo em Linux:</b>
-```
-$ sudo dpkg -i esl-erlang_18.1-1-ubuntu-vivid_amd64.deb
-```
-
 b) Git, disponível em https://git-scm.com/downloads.
 
+Obs.: Esta fora do escopo desta wiki explicar como instalar estes softwares. Basicamente, o processo de instalação é auto explicativo, baixar o softwware e executar o instalador.
 
 ***
 

@@ -44,23 +44,23 @@ erlang-sasl-19.2-1.el7.centos.x86_64
 
 Url: http://ask.xmodulo.com/install-python3-centos.html
 
-0. First, install minimum necessary tools:
+a) First, install minimum necessary tools:
 
 ```
 $ sudo yum install yum-utils 
 ```
 
-1. The latest EPEL 7 repository offers python3 (python 3.4 to be exact)
+b) The latest EPEL 7 repository offers python3 (python 3.4 to be exact)
 ```
 $ sudo yum install epel-release 
 ```
 
-2. Then install python 3.4 and its libraries using yum:
+c) Then install python 3.4 and its libraries using yum:
 ```
 $ sudo yum install python34 
 ```
 
-3. Install pip
+d) Install pip
 ```
 $ curl -O https://bootstrap.pypa.io/get-pip.py
 $ sudo /usr/bin/python3.4 get-pip.py 

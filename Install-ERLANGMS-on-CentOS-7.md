@@ -42,6 +42,7 @@ erlang-sasl-19.2-1.el7.centos.x86_64
 
 ## Build ERLANGMS from sources
 ```
+$ mkdir erlangms
 $ git clone https://github.com/erlangms-ems-bus
 $ cd ems-bus
 $ ./build.sh

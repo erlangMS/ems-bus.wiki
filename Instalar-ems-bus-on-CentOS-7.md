@@ -16,13 +16,39 @@ $ sudo yum install python34
 $ curl -O https://bootstrap.pypa.io/get-pip.py
 $ sudo /usr/bin/python3.4 get-pip.py 
 
+<br>
 
 ## Install OpenLdap tools
 
 openldap-clients – This contains all required LDAP client utilities
+
 openldap – This packages contains the LDAP support libraries
 
 $ yum install -y openldap openldap-clients
+
+<br>
+
+## ODBC config
+
+1. Setup driver FreeTDS to SQL Server in /etc/odbcinst.ini 
+$ vim /etc/odbcinst.ini 
+
+[FreeTDS]
+Description=FreeTDS Driver
+Driver=/usr/lib64/libtdsodbc.so.0
+
+2. Define datasource pessoa in /etc/odbc.ini 
+$ vim /etc/odbc.ini
+
+[pessoa]
+Driver = FreeTDS
+Description = Pessoa
+Trace = No
+Server = localhost
+Database = BDPessoa
+Port = 1433
+
+
 
 
 

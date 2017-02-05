@@ -47,7 +47,7 @@ a) edit /etc/odbcinst.ini
 $ vim /etc/odbcinst.ini 
 ```
 
-b) Insert driver configuration
+b) Insert the FreeTDS driver configuration
 ```
 [FreeTDS]
 Description=FreeTDS Driver

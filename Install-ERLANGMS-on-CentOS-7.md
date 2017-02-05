@@ -42,9 +42,9 @@ erlang-sasl-19.2-1.el7.centos.x86_64
 
 ## Build ERLANGMS from sources
 ```
-git clone https://github.com/erlangms-ems-bus
-cd ems-bus
-./build.sh
+$ git clone https://github.com/erlangms-ems-bus
+$ cd ems-bus
+$ ./build.sh
 ```
 
 ## Install Python3 from EPEL Repository

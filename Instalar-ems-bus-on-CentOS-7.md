@@ -17,4 +17,13 @@ $ curl -O https://bootstrap.pypa.io/get-pip.py
 $ sudo /usr/bin/python3.4 get-pip.py 
 
 
+## Install OpenLdap tools
+
+openldap-clients – This contains all required LDAP client utilities
+openldap – This packages contains the LDAP support libraries
+
+$ yum install -y openldap openldap-clients
+
+
+
 

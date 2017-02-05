@@ -1,5 +1,7 @@
 ## Install Python3 from EPEL Repository
 
+Url: http://ask.xmodulo.com/install-python3-centos.html
+
 0. First, install minimum necessary tools:
 
 $ sudo yum install yum-utils 

@@ -40,13 +40,21 @@ erlang-sasl-19.2-1.el7.centos.x86_64
 ```
 
 
-## Build ERLANGMS from sources
+## Build ERLANGMS from sources or install rpm package
+
+a) Build from sources
 ```
 $ mkdir erlangms
 $ git clone https://github.com/erlangms-ems-bus
 $ cd ems-bus
 $ ./build.sh
 ```
+
+b) Install from rpm package
+```
+$ sudo rpm -ivh ems-bus-1.0.11-el7.centos.x86_64.rpm 
+```
+
 
 ## Install Python3 from EPEL Repository
 

@@ -9,33 +9,33 @@ rpm -Uvh erlang-solutions-1.0-1.noarch.rpm
 b) Refresh the repository cache and install either the erlang package:
 ```
 sudo apt-get update
-sudo yum -y install erlang-hipe-19.2-1.el7.centos.x86_64
-erlang-erl_docgen-19.2-1.el7.centos.x86_64
-erlang-erts-19.2-1.el7.centos.x86_64
-erlang-asn1-19.2-1.el7.centos.x86_64
-erlang-eunit-19.2-1.el7.centos.x86_64
-erlang-syntax_tools-19.2-1.el7.centos.x86_64
-erlang-runtime_tools-19.2-1.el7.centos.x86_64
-erlang-erl_interface-19.2-1.el7.centos.x86_64
-erlang-ic-19.2-1.el7.centos.x86_64
-erlang-stdlib-19.2-1.el7.centos.x86_64
-erlang-ssl-19.2-1.el7.centos.x86_64
-erlang-eldap-19.2-1.el7.centos.x86_64
-erlang-crypto-19.2-1.el7.centos.x86_64
-erlang-public_key-19.2-1.el7.centos.x86_64
-erlang-odbc-19.2-1.el7.centos.x86_64
-erlang-compiler-19.2-1.el7.centos.x86_64
-erlang-tools-19.2-1.el7.centos.x86_64
-erlang-edoc-19.2-1.el7.centos.x86_64
-erlang-kernel-19.2-1.el7.centos.x86_64
-erlang-inets-19.2-1.el7.centos.x86_64
-erlang-xmerl-19.2-1.el7.centos.x86_64
-erlang-parsetools-19.2-1.el7.centos.x86_64
-erlang-mnesia-19.2-1.el7.centos.x86_64
-erlang-doc-19.2-1.el7.centos.x86_64
-erlang-jinterface-19.2-1.el7.centos.x86_64
-erlang-gs-19.2-1.el7.centos.x86_64
-erlang-solutions-1.0-1.noarch
+sudo yum -y install erlang-hipe-19.2-1.el7.centos.x86_64 \
+erlang-erl_docgen-19.2-1.el7.centos.x86_64 \
+erlang-erts-19.2-1.el7.centos.x86_64 \
+erlang-asn1-19.2-1.el7.centos.x86_64 \
+erlang-eunit-19.2-1.el7.centos.x86_64 \
+erlang-syntax_tools-19.2-1.el7.centos.x86_64 \
+erlang-runtime_tools-19.2-1.el7.centos.x86_64 \
+erlang-erl_interface-19.2-1.el7.centos.x86_64 \
+erlang-ic-19.2-1.el7.centos.x86_64 \
+erlang-stdlib-19.2-1.el7.centos.x86_64 \
+erlang-ssl-19.2-1.el7.centos.x86_64 \
+erlang-eldap-19.2-1.el7.centos.x86_64 \
+erlang-crypto-19.2-1.el7.centos.x86_64 \
+erlang-public_key-19.2-1.el7.centos.x86_64 \
+erlang-odbc-19.2-1.el7.centos.x86_64 \
+erlang-compiler-19.2-1.el7.centos.x86_64 \
+erlang-tools-19.2-1.el7.centos.x86_64 \
+erlang-edoc-19.2-1.el7.centos.x86_64 \
+erlang-kernel-19.2-1.el7.centos.x86_64 \
+erlang-inets-19.2-1.el7.centos.x86_64 \
+erlang-xmerl-19.2-1.el7.centos.x86_64 \
+erlang-parsetools-19.2-1.el7.centos.x86_64 \
+erlang-mnesia-19.2-1.el7.centos.x86_64 \
+erlang-doc-19.2-1.el7.centos.x86_64 \
+erlang-jinterface-19.2-1.el7.centos.x86_64 \
+erlang-gs-19.2-1.el7.centos.x86_64 \
+erlang-solutions-1.0-1.noarch \
 erlang-sasl-19.2-1.el7.centos.x86_64
 ```
 

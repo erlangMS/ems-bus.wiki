@@ -90,6 +90,7 @@ $ yum install -y openldap openldap-clients
 
 ### Compiling FreeTDS driver from sources (driver for SQL Server)
 
+```
 $ cd ~/Downloads
 $ wget ftp://ftp.freetds.org/pub/freetds/stable/freetds-patched.tar.gz
 $ tar -xzf freetds-patched.tar.gz 
@@ -97,7 +98,7 @@ $ cd freetds-1.00.25/
 $ ./configure
 $ sudo make
 $ sudo make install
-
+```
 
 ****
 

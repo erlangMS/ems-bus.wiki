@@ -65,17 +65,17 @@ Url: http://ask.xmodulo.com/install-python3-centos.html
 a) First, install minimum necessary tools:
 
 ```
-$ sudo yum install yum-utils 
+$ sudo yum -y install yum-utils 
 ```
 
 b) The latest EPEL 7 repository offers python3 (python 3.4 to be exact)
 ```
-$ sudo yum install epel-release 
+$ sudo yum -y install epel-release 
 ```
 
 c) Then install python 3.4 and its libraries using yum:
 ```
-$ sudo yum install python34 
+$ sudo yum -y install python34 
 ```
 
 d) Install pip
@@ -93,7 +93,7 @@ openldap-clients – This contains all required LDAP client utilities
 openldap – This packages contains the LDAP support libraries
 
 ```
-$ sudo yum install -y openldap openldap-clients
+$ sudo yum -y install openldap openldap-clients
 ```
 
 ****

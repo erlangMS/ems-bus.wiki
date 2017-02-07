@@ -40,7 +40,7 @@ erlang-sasl-19.2-1.el7.centos.x86_64
 ```
 
 
-## Build ERLANGMS from sources or install rpm package
+## Install ERLANGMS
 
 a) Build from sources
 ```
@@ -52,6 +52,7 @@ $ ./build.sh
 
 b) Install from rpm package
 ```
+$ wget https://github.com/erlangMS/releases/blob/master/ems-bus_1.0.11/ems-bus-1.0.11-el7.centos.x86_64.rpm
 $ sudo rpm -ivh ems-bus-1.0.11-el7.centos.x86_64.rpm 
 ```
 

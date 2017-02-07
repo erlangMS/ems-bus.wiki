@@ -40,24 +40,6 @@ erlang-sasl-19.2-1.el7.centos.x86_64
 ```
 
 
-## Install ERLANGMS
-
-a) Build from sources
-```
-$ mkdir erlangms
-$ git clone https://github.com/erlangms-ems-bus
-$ cd ems-bus
-$ ./build.sh
-```
-
-b) Install from rpm package
-```
-$ wget https://github.com/erlangMS/releases/raw/master/ems-bus_1.0.11/ems-bus-1.0.11-el7.centos.x86_64.rpm
-$ sudo rpm -ihv ems-bus-1.0.11-el7.centos.x86_64.rpm 
-
-```
-
-
 ## Install Python3 from EPEL Repository
 
 Url: http://ask.xmodulo.com/install-python3-centos.html
@@ -154,6 +136,22 @@ Port = 1433
 ```
 
 
+## Install ERLANGMS
+
+a) Build from sources
+```
+$ mkdir erlangms
+$ git clone https://github.com/erlangms-ems-bus
+$ cd ems-bus
+$ ./build.sh
+```
+
+b) Install from rpm package
+```
+$ wget https://github.com/erlangMS/releases/raw/master/ems-bus_1.0.11/ems-bus-1.0.11-el7.centos.x86_64.rpm
+$ sudo rpm -ihv ems-bus-1.0.11-el7.centos.x86_64.rpm 
+
+```
 
 
 

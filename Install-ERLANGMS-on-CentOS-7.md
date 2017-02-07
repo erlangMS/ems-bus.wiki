@@ -3,7 +3,7 @@
 a) Adding Erlang repository entry
 ```
 wget https://packages.erlang-solutions.com/erlang-solutions-1.0-1.noarch.rpm
-rpm -Uvh erlang-solutions-1.0-1.noarch.rpm
+sudo rpm -Uvh erlang-solutions-1.0-1.noarch.rpm
 ```
 
 b) Refresh the repository cache and install either the erlang package:

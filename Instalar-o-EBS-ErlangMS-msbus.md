@@ -1,6 +1,6 @@
 Antes de seguir as instruções deste tutorial, é necessário instalar os seguintes softwares:
 
-a) Erlang, versão OTP 18 ou superior, disponível em https://www.erlang-solutions.com.
+a) Erlang, versão OTP 20.3 ou superior, disponível em https://www.erlang.org/.
 
 b) Git, disponível em https://git-scm.com/downloads.
 
